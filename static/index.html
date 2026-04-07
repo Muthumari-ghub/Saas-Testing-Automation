@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Detector | Premium Tech Stack Analysis</title>
+    <meta name="description" content="State-of-the-art static analysis tool for identifying programming languages and frameworks in your projects.">
+    <!-- Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container animate-fade-in">
+        <header>
+            <h1>Language Detector</h1>
+            <p class="subtitle">Elevating technical insight through advanced static code inspection and pattern recognition.</p>
+        </header>
+
+        <main>
+            <div class="upload-wrapper glass animate-fade-in">
+                <div class="upload-buttons">
+                    <button class="btn-upload" onclick="document.getElementById('file-input').click()">
+                        <i class="fas fa-file-export"></i> Browse Files
+                    </button>
+                    <button class="btn-upload btn-secondary" onclick="document.getElementById('folder-input').click()">
+                        <i class="fas fa-folder-open"></i> Browse Folder
+                    </button>
+                    <input type="file" id="file-input" multiple>
+                    <input type="file" id="folder-input" webkitdirectory directory multiple>
+                </div>
+
+                <div class="drop-zone" id="drop-zone">
+                    <div class="upload-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Or Drag & Drop</h3>
+                    <p>ZIP archives or multiple folders are supported.</p>
+                </div>
+            </div>
+
+            <div class="loading" id="loading-state">
+                <div class="spinner"></div>
+                <h3>Processing Repository</h3>
+                <p>Decoding patterns and identifying technical footprints...</p>
+            </div>
+
+            <div id="results">
+                <div class="grid">
+                    <div class="card glass glass-float">
+                        <div class="card-title"><i class="fas fa-project-diagram"></i> Project Architecture</div>
+                        <div class="card-value" id="res-project-type">-</div>
+                    </div>
+                    <div class="card glass glass-float">
+                        <div class="card-title"><i class="fas fa-file-code"></i> Total Integrity</div>
+                        <div class="card-value" id="res-total-files">0</div>
+                    </div>
+                </div>
+
+                <div class="grid">
+                    <div class="card glass">
+                        <div class="card-title"><i class="fas fa-chart-pie"></i> Ecosystem Distribution</div>
+                        <div class="chart-container">
+                            <canvas id="lang-chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card glass">
+                        <div class="card-title"><i class="fas fa-list-ul"></i> Language Composition</div>
+                        <div id="res-languages-list">
+                            <!-- Languages will be injected here -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid">
+                    <div class="card glass">
+                        <div class="card-title"><i class="fas fa-layer-group"></i> Frameworks & Engines</div>
+                        <div class="framework-list" id="res-frameworks-list">
+                            <!-- Frameworks will be injected here -->
+                        </div>
+                    </div>
+                    <div class="card glass">
+                        <div class="card-title"><i class="fas fa-search"></i> Neural Insights</div>
+                        <div id="res-observations-list">
+                            <!-- Observations will be injected here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Language Detection Agent. Engineered for Visual Excellence.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
